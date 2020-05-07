@@ -1,5 +1,5 @@
 Arcade keyboard with STM32 Cube IDE
-![](https://github.com/dottorconti/hido/blob/master/01_hardware/Jopen.jpg)
+!{width: 5%}[](https://github.com/dottorconti/hido/blob/master/01_hardware/Jopen.jpg)
 Features:
 37 Input 
 4 input can be configured ANALOG
