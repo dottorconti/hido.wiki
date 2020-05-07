@@ -3,10 +3,10 @@ Arcade keyboard with STM32 Cube IDE
 <img src="https://github.com/dottorconti/hido/blob/master/01_hardware/Jopen.jpg" width="600">
 
 Features:
-37 Input 
-4 input can be configured ANALOG
-2 input can be configured with TIMER
-all input can be configured DIGITAL
+- 37 Input 
+- 4 input can be configured ANALOG
+- 2 input can be configured with TIMER
+- All input can be configured DIGITAL
 
 
 - Emulate Keyboard HID
